@@ -1,0 +1,2 @@
+#!/bin/sh
+exec jshell -s -R-Deasypak.args="$*" "$HOME/.local/bin/easypak.jsh"
